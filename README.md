@@ -78,7 +78,7 @@ These metrics indicate the model captures a significant portion of the price var
 ## ▶️ How to Run the Project
 
 **1. Clone the repo**
-git clone https://github.com/YOUR-USERNAME/house-price-prediction.git
+git clone https://github.com/mdnica/house-price-prediction.git
 
 **2. Create and activate a virtual environment**
 python -m venv .venv
@@ -89,8 +89,11 @@ pip install pandas scikit-learn seaborn matplotlib
 
 **4. Run scripts**
 python data_loading.py
+
 python data_exploration.py
+
 python model_training.py
+
 python model_evaluation.py
 
 ---
